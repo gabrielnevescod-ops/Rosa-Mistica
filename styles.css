@@ -7,10 +7,10 @@
   border: none;
   text-decoration: none;
   transition: 0.2s linear;
-
+  box-sizing: border-box; /* <-- ADICIONE ESTA LINHA */
   -webkit-tap-highlight-color: transparent;
-  
 }
+
 
 body {
   background-color: #faedf0;
@@ -420,7 +420,7 @@ section {
   /* Centraliza a bandeja na tela */
   padding: 0 20px;
   /* Uma margem de segurança para telas de celular */
-  margin-left: -50px;
+  
 
 }
 
@@ -1440,16 +1440,40 @@ footer {
    RESPONSIVIDADE E ADAPTAÇÃO DE TELAS
    ========================================= */
 
-/* 1. Laptops e Notebooks médios (<= 1024px) */
-@media (max-width: 1024px) {
-    /* Ajusta o grid para 2 colunas e remove a margem forçada */
-    .container-dos-cards {
-        grid-template-columns: repeat(2, 1fr);
-        margin-left: 0;
-        padding: 0 20px;
+/* 1. Tablets (em pé e deitados) e Notebooks menores (<= 1180px) */
+@media (max-width: 1180px) {
+    /* Centraliza o menu e ajusta espaçamentos do topo */
+    .header section {
+        padding: 10px 25px;
     }
 
-    /* Empilha seções que dividiam espaço lado a lado */
+    .header nav {
+        transform: none;
+    }
+
+    .navbar a {
+        font-size: 20px;
+        margin: 0 0.7rem;
+    }
+
+    /* Ajusta o título principal e a tag para não estourarem no tablet */
+    .texto-principal {
+        font-size: 56px;
+    }
+
+    .tag-novidades {
+        transform: scale(1.1);
+    }
+
+    /* Cards em 2 colunas bem centralizadas */
+    .container-dos-cards {
+        grid-template-columns: repeat(2, 1fr);
+        margin: 0 auto;
+        padding: 0 25px;
+        gap: 25px;
+    }
+
+    /* Empilha seções de 2 colunas (Sobre, Contato e Inspirações) */
     .layout-duas-colunas,
     .layout-contato,
     .grid-inspiracoes {
@@ -1457,7 +1481,13 @@ footer {
         align-items: center;
     }
 
-    /* Remove deslocamentos forçados (transforms) que quebram a tela */
+    .coluna-info,
+    .coluna-formulario {
+        width: 100%;
+        max-width: 650px;
+    }
+
+    /* Remove os scales que quebram o alinhamento no tablet */
     .coluna-texto,
     .badge-autor,
     .titulo-principal {
@@ -1466,14 +1496,17 @@ footer {
     }
 
     .foto-autora {
-        max-width: 80%; /* Evita que a foto fique gigante no tablet */
+        max-width: 360px;
+        margin: 0 auto;
     }
-    
-    /* Centraliza o menu retirando o distanciamento horizontal */
-    .header nav {
-        transform: none; 
+
+    /* Ajusta o rodapé para não espremer as colunas */
+    .rodape-colunas {
+        gap: 50px;
+        padding: 0 20px;
     }
 }
+
 
 /* 2. Mobile Grande e Tablets (<= 768px) */
 @media (max-width: 768px) {
