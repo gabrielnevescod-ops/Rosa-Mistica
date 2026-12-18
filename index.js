@@ -18,7 +18,7 @@ const minhasPoesias = {
             Debruço-me sobre tua lágrima.<br>
             Acolho tua dor em minha dor.<br>
             Tuas mãos em minhas mãos<br>
-            Formam o calice em que te cubro, doce alma<br><br>
+            Formam o cálice em que te cubro, doce alma<br><br>
             
             Escuto a música do teu coração,<br>
             única sinfonia que agora existe.<br>
@@ -61,11 +61,11 @@ const minhasPoesias = {
         exibirNaInicio: true,
         versos: `
             Oh, amor meu, te amarei com todo o meu viver,<br>
-            minhas forças mais íntimas de darei,<br>
+            minhas forças mais íntimas te darei,<br>
             te amarei em todo meu ser,<br>
             oh, meu amor, te amei, te amo, te amarei!<br><br>
 
-            Meu a olhar a silenciosa prece a te envolver,<br>
+            Meu olhar a silenciosa prece a te envolver,<br>
             e ao te olhar me entregarei ao eterno amor,<br>
             sentirei a chama do mistério em seu ardor<br>
             contemplando na intimidade do nosso nascer<br><br>
@@ -144,7 +144,7 @@ const minhasPoesias = {
 
             Se no silêcio tu és música, se em toda música<br>
             tu és bendito silêncio, és o anúncio calado<br>
-            que enamora humildmente...<br>
+            que enamora humildemente...<br>
             Meu Deus! Onde não estás?<br><br>
             
             Quando meu coração encontra outro,<br>
@@ -203,7 +203,7 @@ const minhasPoesias = {
             e ofereça-me aos teus silêncios.<br><br>
 
             Tu habitas as esferas todas,<br>
-            Tu reúnes os espaços inifinitos,<br>
+            Tu reúnes os espaços infinitos,<br>
             Tu transbordas da luz e aqueces o sol.<br><br>
 
             Leva-me em ti, aos encantos divinos de tua releveção.<br>
@@ -368,6 +368,19 @@ const paginas = {
                                 <small>Porto Alegre RS</small>
                             </div>
                         </div>
+
+                          <a href="https://wa.me/555195180754" target="_blank" rel="noopener noreferrer" class="item-contato">
+                            <div class="icone-contato rosa">
+                                <img src="./LogoWatss.png" alt="WhatsApp" class="icone-social">
+                            </div>
+                            <div class="texto-contato">
+                                <strong>WHATSAPP</strong>
+                                <span>(51) 9518-0754</span>
+                                <small>Clique para enviar uma mensagem</small>
+                            </div>
+                        </a>
+
+
                     </div>
 
                   
