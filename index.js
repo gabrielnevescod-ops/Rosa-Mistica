@@ -220,6 +220,44 @@ const minhasPoesias = {
 // ==========================================
 const paginas = {
     inicio: `
+
+            <section class="banner-livro">
+
+            
+            <div class="banner-conteudo">
+                <div class="banner-tag">
+                    <span class="linha-tag"></span>
+                    <span>NOVO LIVRO</span>
+                    <span class="linha-tag"></span>
+                </div>
+
+                               <h1 class="banner-titulo">
+                    <img src="./geminiEstrelada.png" alt="Estrela da Manhã - Poesia" class="img-titulo-livro">
+                </h1>
+
+
+                <p class="banner-subtitulo">
+                    Uma jornada poética entre o amor,<br>
+                    a alma e os mistérios da existência.
+                </p>
+
+                <div class="banner-acoes">
+                    <a href="https://www.besourobox.com.br/autoconhecimento/pre-venda-0501-estrela-da-manha" target="_blank" rel="noopener noreferrer" class="btn-prevenda">
+                        Pré-venda →
+                    </a>
+                    <a href="https://www.besourobox.com.br/autoconhecimento/pre-venda-0501-estrela-da-manha" target="_blank" rel="noopener noreferrer" class="link-exemplar">
+                        Garanta o seu exemplar
+                    </a>
+                </div>
+            </div>
+
+            <div class="banner-capa">
+                <img src="./Capa trasnparente.png" alt="Capa do livro Estrela da Manhã - Bruna Witcoski">
+            </div>
+        </section>
+
+
+
         <main class="segundadiv">
             <div class="tag-novidades">
                 <span class="icone-brilho">✨</span>

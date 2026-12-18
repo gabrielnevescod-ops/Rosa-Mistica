@@ -124,8 +124,8 @@ section {
   /* Centraliza na horizontal */
   align-items: center;
   /* Centraliza na vertical */
-  min-height: 100vh;
-  /* Garante que o body ocupe 100% da altura da tela */
+  min-height: auto; 
+  padding: 80px 20px;
   flex-direction: column;
   /* Empilha os elementos de cima para baixo */
   margin: 0;
@@ -230,11 +230,13 @@ section {
 
 
 .lupaimg {
-  padding: 8px;
-  border-radius: 50%;
-  transition: all 0.3 ease;
-  cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-sizing: content-box;
 }
+
 
 .lupaimg:hover {
   box-shadow: 0px 0px 8px #faedf0;
@@ -1411,6 +1413,146 @@ footer {
 }
 
 
+/* =========================================
+   BANNER DE LANÇAMENTO DO LIVRO
+   ========================================= */
+.banner-livro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    max-width: 1200px;
+    min-height: calc(100vh - 100px);
+    margin: 0 auto;
+    padding: 40px 20px;
+    
+}
+
+.banner-conteudo {
+    flex: 1.1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.banner-tag {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #2c3e50;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.linha-tag {
+    width: 70px;
+    height: 1px;
+    background-color: #bfa5ad;
+}
+
+.banner-titulo {
+    font-family: 'Great Vibes', cursive;
+    font-weight: normal;
+    color: #103742;
+    line-height: 0.95;
+    margin-bottom: 25px;
+}
+
+.img-titulo-livro {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+
+.titulo-linha1 {
+    display: block;
+    font-size: 130px;
+}
+
+.titulo-linha2 {
+    display: block;
+    font-size: 90px;
+    margin-top: -15px;
+}
+
+.titulo-poesia {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 18px;
+    letter-spacing: 4px;
+    color: #103742;
+    vertical-align: super;
+    margin-left: 8px;
+}
+
+.banner-subtitulo {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 22px;
+    color: #2c3e50;
+    line-height: 1.5;
+    margin-bottom: 35px;
+}
+
+.banner-acoes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.btn-prevenda {
+    background: linear-gradient(to right, #FF3B7C, #A838FF);
+    color: #ffffff;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 16px 48px;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(168, 56, 255, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-prevenda:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(168, 56, 255, 0.4);
+}
+
+.link-exemplar {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 15px;
+    color: #2c3e50;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.link-exemplar:hover {
+    color: #FF3B7C;
+}
+
+.banner-capa {
+    flex: 0.9;
+    display: flex;
+    justify-content: center;
+}
+
+.banner-capa img {
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    filter: drop-shadow(0 25px 30px rgba(0, 0, 0, 0.25));
+    transition: transform 0.4s ease;
+}
+
+.banner-capa img:hover {
+    transform: translateY(-6px);
+}
+
+
 /* --- Ajustes Exclusivos para o Rodapé no Computador --- */
 @media (min-width: 769px) {
     
@@ -1505,7 +1647,55 @@ footer {
         gap: 50px;
         padding: 0 20px;
     }
+
+        /* Banner do Livro - Tablet na horizontal */
+    .banner-livro {
+        min-height: auto;
+        padding: 50px 30px;
+        gap: 30px;
+    }
+
+    .img-titulo-livro {
+        max-width: 380px;
+    }
+
+    .banner-subtitulo {
+        font-size: 19px;
+        margin-bottom: 28px;
+    }
+
+    .banner-capa img {
+        max-width: 350px;
+    }
+
 }
+
+
+/* Tablet em pé (<= 900px) */
+@media (max-width: 900px) {
+    .banner-livro {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 25px 60px;
+        gap: 35px;
+    }
+
+    .banner-conteudo,
+    .banner-capa {
+        flex: none;
+        width: 100%;
+    }
+
+    .img-titulo-livro {
+        max-width: 400px;
+    }
+
+    .banner-capa img {
+        max-width: 320px;
+    }
+}
+
+
 
 
 /* 2. Mobile Grande e Tablets (<= 768px) */
@@ -1515,7 +1705,6 @@ footer {
         display: none;
     }
 
-    
 
     .header section {
         flex-direction: column;
@@ -1790,6 +1979,60 @@ footer {
     .titulo-inspiracoes {
       display: none;
     }
+
+
+        /* Banner do Livro - Celular */
+       .banner-livro {
+        padding: 100px 20px 20px;
+        gap: 30px;
+    }
+
+    .segundadiv {
+        min-height: auto;
+        padding-top: 25px;
+        margin-top: 0;
+    }
+
+    .tag-novidades {
+        margin-top: 0;
+    }
+
+
+    .banner-tag {
+        font-size: 13px;
+        letter-spacing: 2.5px;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    .linha-tag {
+        width: 40px;
+    }
+
+    .img-titulo-livro {
+        max-width: 310px;
+    }
+
+    .banner-subtitulo {
+        font-size: 17px;
+        max-width: 340px;
+        margin-bottom: 24px;
+    }
+
+    .banner-subtitulo br {
+        display: none;
+    }
+
+    .btn-prevenda {
+        font-size: 18px;
+        padding: 14px 40px;
+    }
+
+    .banner-capa img {
+        max-width: 260px;
+    }
+
+
 }
 
 /* 3. Mobile Pequeno (<= 480px) */
